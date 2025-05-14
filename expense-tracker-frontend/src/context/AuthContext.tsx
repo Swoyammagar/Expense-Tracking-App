@@ -224,8 +224,8 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   };
 
   const logout = () => {
-    // Cookies.remove("token");
-    // Cookies.remove("user");
+    Cookies.remove("token");
+    Cookies.remove("user");
     delete axios.defaults.headers.common["Authorization"];
     setUser(null);
     router.push("/login");
